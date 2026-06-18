@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Fondo de jugador Deportes Puerto Montt</title>
+  <desc id="desc">Fondo azul y celeste con líneas de cancha para tarjetas de jugadores.</desc>
+  <rect width="720" height="620" fill="#071d39"/>
+  <path d="M0 428c120-92 244-126 372-102s244 2 348-66v360H0V428Z" fill="#0b2b51"/>
+  <path d="M110 0v620M360 0v620M610 0v620M0 166h720M0 430h720" stroke="#2aa8df" stroke-width="4" opacity=".28"/>
+  <circle cx="360" cy="310" r="108" fill="none" stroke="#fff" stroke-width="6" opacity=".18"/>
+  <path d="M288 158h144l42 62-114 84-114-84 42-62Z" fill="#fff" opacity=".95"/>
+  <text x="360" y="246" fill="#071d39" font-family="Arial, sans-serif" font-size="54" font-weight="900" text-anchor="middle">DPM</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Polerón Puerto 2026 Deportes Puerto Montt</title>
+  <desc id="desc">Mockup de polerón azul marino con capucha y marca DPM.</desc>
+  <rect width="720" height="620" fill="#eaf2f7"/>
+  <path d="M242 120c26-45 70-68 118-68s92 23 118 68l80 52 62 168-92 34-42-102v258H234V272l-42 102-92-34 62-168 80-52Z" fill="#0b2b51" stroke="#071d39" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M278 132c20 34 47 52 82 52s62-18 82-52" fill="none" stroke="#2aa8df" stroke-width="18" stroke-linecap="round"/>
+  <path d="M312 326h96c36 0 60 22 60 54v82H252v-82c0-32 24-54 60-54Z" fill="#071d39" stroke="#2aa8df" stroke-width="10"/>
+  <text x="360" y="267" fill="#fff" font-family="Arial, sans-serif" font-size="56" font-weight="900" text-anchor="middle">DPM</text>
+  <text x="360" y="430" fill="#fff" font-family="Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle">PUERTO 2026</text>
+</svg>

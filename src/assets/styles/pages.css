@@ -1,0 +1,273 @@
+.page-shell {
+  min-height: 72vh;
+  padding: 72px 0 90px;
+  background: var(--surface);
+}
+
+.page-heading {
+  margin-bottom: 38px;
+}
+
+.page-heading h1 {
+  margin-bottom: 14px;
+}
+
+.page-heading p:not(.eyebrow) {
+  max-width: 680px;
+  font-size: 1.08rem;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.55fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.two-column > *,
+.story-grid > *,
+.club-hero-grid > *,
+.shop-layout > * {
+  min-width: 0;
+}
+
+.story-grid,
+.club-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 34px;
+  align-items: center;
+}
+
+.story-grid img,
+.club-hero-grid img {
+  width: 100%;
+  height: 100%;
+  max-height: 520px;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.story-content {
+  padding: 10px 0;
+}
+
+.story-content p {
+  font-size: 1.04rem;
+}
+
+.club-preview {
+  background: var(--white);
+}
+
+.shop-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+.success-message {
+  margin-bottom: 24px;
+  padding: 14px 16px;
+  border: 1px solid rgba(16, 148, 108, 0.3);
+  border-radius: var(--radius);
+  background: rgba(16, 148, 108, 0.1);
+  color: #07583f;
+  font-weight: 850;
+}
+
+.ticket-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ticket-card {
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+}
+
+.ticket-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius);
+  background: var(--navy-900);
+  color: var(--white);
+}
+
+.ticket-card h2 {
+  font-size: 1.35rem;
+  margin-bottom: 0;
+}
+
+.ticket-card dl {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.ticket-card dl div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1px 9px;
+}
+
+.ticket-card dt {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.ticket-card dd {
+  margin: 0;
+  color: var(--navy-950);
+  font-weight: 850;
+}
+
+.ticket-card svg {
+  grid-row: span 2;
+  color: var(--sky-600);
+}
+
+.membership-section {
+  padding-bottom: 0;
+}
+
+.membership-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.plan-card {
+  display: grid;
+  padding: 26px;
+}
+
+.plan-card h3 {
+  font-size: 1.5rem;
+}
+
+.plan-card ul {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  margin: 0 0 24px;
+  list-style: none;
+}
+
+.plan-card li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--navy-800);
+  font-weight: 760;
+}
+
+.plan-card li svg {
+  color: var(--green-500);
+  flex: 0 0 auto;
+}
+
+.club-page {
+  background: var(--white);
+}
+
+.club-hero-grid {
+  margin-bottom: 34px;
+}
+
+.club-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 18px;
+}
+
+.club-facts article {
+  min-height: 132px;
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  padding: 18px;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.club-facts svg {
+  color: var(--sky-600);
+}
+
+.club-facts span {
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 850;
+  text-transform: uppercase;
+}
+
+.club-facts strong {
+  color: var(--navy-950);
+}
+
+.history-copy {
+  padding: 34px;
+  margin-bottom: 28px;
+}
+
+.history-copy h2 {
+  font-size: 2rem;
+}
+
+.history-copy p {
+  max-width: 960px;
+  font-size: 1.04rem;
+}
+
+.values-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.value-card {
+  padding: 26px;
+}
+
+@media (max-width: 1020px) {
+  .shop-layout,
+  .two-column,
+  .story-grid,
+  .club-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-panel {
+    position: static;
+  }
+
+  .ticket-grid,
+  .membership-grid,
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .story-grid img,
+  .club-hero-grid img {
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 700px) {
+  .page-shell {
+    padding: 48px 0 64px;
+  }
+
+  .ticket-grid,
+  .membership-grid,
+  .values-grid,
+  .club-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .history-copy {
+    padding: 22px;
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Bufanda Chinquihue Deportes Puerto Montt</title>
+  <desc id="desc">Mockup de bufanda azul, blanca y celeste de Deportes Puerto Montt.</desc>
+  <rect width="720" height="620" fill="#eaf2f7"/>
+  <g transform="translate(90 245)">
+    <path d="M0 0h540v130H0z" fill="#071d39" stroke="#071d39" stroke-width="12" rx="10"/>
+    <path d="M0 22h540v28H0zM0 80h540v28H0z" fill="#fff"/>
+    <path d="M90 0h58v130H90zM392 0h58v130h-58z" fill="#2aa8df"/>
+    <text x="270" y="82" fill="#fff" font-family="Arial, sans-serif" font-size="54" font-weight="900" text-anchor="middle">CHINQUIHUE</text>
+    <g fill="#071d39">
+      <path d="M-42 4h42v18h-42zM-42 34h42v18h-42zM-42 64h42v18h-42zM-42 94h42v18h-42z"/>
+      <path d="M540 4h42v18h-42zM540 34h42v18h-42zM540 64h42v18h-42zM540 94h42v18h-42z"/>
+    </g>
+  </g>
+</svg>

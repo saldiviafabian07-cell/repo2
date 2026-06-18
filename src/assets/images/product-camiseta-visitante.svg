@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Camiseta visitante Deportes Puerto Montt</title>
+  <desc id="desc">Mockup de camiseta azul marino con detalles blancos y celestes.</desc>
+  <rect width="720" height="620" fill="#eaf2f7"/>
+  <path d="M120 132 248 72h224l128 60-54 142-76-32v278H250V242l-76 32-54-142Z" fill="#071d39" stroke="#2aa8df" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M284 72c10 45 37 70 76 70s66-25 76-70" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M250 260h220v20H250zM250 360h220v20H250z" fill="#fff"/>
+  <path d="M250 294h220v52H250z" fill="#2aa8df"/>
+  <path d="M330 206h60l24 34-54 40-54-40 24-34Z" fill="#fff"/>
+  <text x="360" y="245" fill="#071d39" font-family="Arial, sans-serif" font-size="28" font-weight="900" text-anchor="middle">DPM</text>
+  <text x="360" y="440" fill="#fff" font-family="Arial, sans-serif" font-size="78" font-weight="900" text-anchor="middle">SUR</text>
+</svg>

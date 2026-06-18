@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Gorra oficial Deportes Puerto Montt</title>
+  <desc id="desc">Mockup de gorra azul marino con insignia DPM.</desc>
+  <rect width="720" height="620" fill="#eaf2f7"/>
+  <path d="M174 332c14-116 82-180 188-180 105 0 173 64 188 180H174Z" fill="#071d39" stroke="#071d39" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M174 332c122 44 248 44 376 0 76 2 128 22 156 58-118 64-300 74-546 40-74-10-117-30-130-60 30-24 78-37 144-38Z" fill="#2aa8df" stroke="#071d39" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M282 232h156l40 58-118 82-118-82 40-58Z" fill="#fff"/>
+  <text x="360" y="304" fill="#071d39" font-family="Arial, sans-serif" font-size="48" font-weight="900" text-anchor="middle">DPM</text>
+  <path d="M260 174c42 42 158 42 200 0" fill="none" stroke="#2aa8df" stroke-width="12" stroke-linecap="round"/>
+</svg>
